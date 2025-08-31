@@ -1,0 +1,11 @@
+21:14:17.258 [main] INFO  Main - Created file: data.csv
+21:14:17.264 [main] INFO  Main - Using base config: data.csv
+21:14:17.633 [main] INFO  Main - Using standard port 8080
+21:14:17.732 [main] INFO  TCPListener - Listening on port 8080
+21:14:23.579 [main] INFO  TCPListener - Accepted connection from /127.0.0.1:53461
+21:14:23.725 [main] INFO  TCPListener - Received request Request[commandName=get_meta, body=Body[elements=[], args=[Ljava.lang.String;@25f4878b]] from /127.0.0.1:53461
+21:14:23.754 [main] INFO  TCPListener - Wrote callback from request Request[commandName=get_meta, body=Body[elements=[], args=[Ljava.lang.String;@25f4878b]] to /127.0.0.1:53461
+21:14:30.791 [main] INFO  TCPListener - Accepted connection from /127.0.0.1:53462
+21:14:30.792 [main] INFO  TCPListener - Received request Request[commandName=show, body=Body[elements=[], args=[Ljava.lang.String;@2e48362c]] from /127.0.0.1:53462
+21:14:30.793 [main] INFO  TCPListener - Wrote callback from request Request[commandName=show, body=Body[elements=[], args=[Ljava.lang.String;@2e48362c]] to /127.0.0.1:53462
+21:14:44.704 [Thread-0] INFO  Server - Exit command
