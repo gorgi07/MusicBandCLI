@@ -1,4 +1,4 @@
-# Music Band Collection · Lab 6
+# MusicBandCLI
 
 Клиент-серверное консольное приложение на Java для управления коллекцией музыкальных групп. Пользователь отправляет команды по TCP, сервер обрабатывает их и хранит коллекцию в памяти с возможностью сохранения в CSV-файл.
 
@@ -20,8 +20,8 @@
 Понадобится JDK 21. Gradle Wrapper скачает Gradle 8.10 и зависимости при первом запуске.
 
 ```bash
-git clone https://github.com/gorgi07/java-labs-lab6_final.git
-cd java-labs-lab6_final/java-labs-lab6
+git clone https://github.com/gorgi07/MusicBandCLI.git
+cd MusicBandCLI/java-labs-lab6
 bash gradlew client server
 ```
 
